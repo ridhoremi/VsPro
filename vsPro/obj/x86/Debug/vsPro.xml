@@ -1,0 +1,100 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+vsPro
+</name>
+</assembly>
+<members>
+<member name="T:vsPro.ds_global.gl_NeracaSaldoDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:vsPro.ds_global.gl_BukuBesarDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:vsPro.ds_global.gl_LapJurnalDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:vsPro.ds_global.gl_Neraca2DataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:vsPro.ds_global.gl_LabaRugiDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:vsPro.ds_global.gl_CoaDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:vsPro.ds_global.gl_NeracaSaldoRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:vsPro.ds_global.gl_BukuBesarRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:vsPro.ds_global.gl_LapJurnalRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:vsPro.ds_global.gl_Neraca2Row">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:vsPro.ds_global.gl_LabaRugiRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:vsPro.ds_global.gl_CoaRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:vsPro.ds_global.gl_NeracaSaldoRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:vsPro.ds_global.gl_BukuBesarRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:vsPro.ds_global.gl_LapJurnalRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:vsPro.ds_global.gl_Neraca2RowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:vsPro.ds_global.gl_LabaRugiRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:vsPro.ds_global.gl_CoaRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:vsPro.ds_global">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="P:vsPro.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:vsPro.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="T:vsPro.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+</members>
+</doc>

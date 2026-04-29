@@ -1,0 +1,47 @@
+C:\Users\RIDHO\OneDrive\Documents\Visual Studio 2013\Projects\vsPro\vsPro\bin\Debug\vsPro.exe.config
+C:\Users\RIDHO\OneDrive\Documents\Visual Studio 2013\Projects\vsPro\vsPro\bin\Debug\vsPro.exe
+C:\Users\RIDHO\OneDrive\Documents\Visual Studio 2013\Projects\vsPro\vsPro\bin\Debug\vsPro.pdb
+C:\Users\RIDHO\OneDrive\Documents\Visual Studio 2013\Projects\vsPro\vsPro\bin\Debug\vsPro.xml
+C:\Users\RIDHO\OneDrive\Documents\Visual Studio 2013\Projects\vsPro\vsPro\obj\Debug\vsPro.frmHome.resources
+C:\Users\RIDHO\OneDrive\Documents\Visual Studio 2013\Projects\vsPro\vsPro\obj\Debug\vsPro.Resources.resources
+C:\Users\RIDHO\OneDrive\Documents\Visual Studio 2013\Projects\vsPro\vsPro\obj\Debug\vsPro.vbproj.GenerateResource.Cache
+C:\Users\RIDHO\OneDrive\Documents\Visual Studio 2013\Projects\vsPro\vsPro\obj\Debug\vsPro.exe
+C:\Users\RIDHO\OneDrive\Documents\Visual Studio 2013\Projects\vsPro\vsPro\obj\Debug\vsPro.xml
+C:\Users\RIDHO\OneDrive\Documents\Visual Studio 2013\Projects\vsPro\vsPro\obj\Debug\vsPro.pdb
+C:\Users\RIDHO\OneDrive\Documents\Visual Studio 2013\Projects\vsPro\vsPro\obj\Debug\vsPro.frmTransaksiJournal.resources
+C:\Users\RIDHO\OneDrive\Documents\Visual Studio 2013\Projects\vsPro\vsPro\obj\Debug\vsPro.vbprojResolveAssemblyReference.cache
+C:\Users\RIDHO\OneDrive\Documents\Visual Studio 2013\Projects\vsPro\vsPro\obj\Debug\vsPro.frmCariJournalUmum.resources
+C:\Users\RIDHO\OneDrive\Documents\Visual Studio 2013\Projects\vsPro\vsPro\obj\Debug\vsPro.Form1.resources
+C:\Users\RIDHO\OneDrive\Documents\Visual Studio 2013\Projects\vsPro\vsPro\obj\Debug\vsPro.frnCari.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\bin\Debug\vsPro.exe.config
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.exe
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.xml
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.pdb
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\bin\Debug\vsPro.exe
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\bin\Debug\vsPro.pdb
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\bin\Debug\vsPro.xml
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.vbprojResolveAssemblyReference.cache
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.frmCariJournalUmum.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.Form1.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.frmHome.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.frnCari.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.Resources.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.frmTransaksiJournal.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.vbproj.GenerateResource.Cache
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.Tampil.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.frmSetupCoa.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.frmSetupCoaTipe.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.frmSetupDepartemen.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.frmPindahSaldo.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.frmPreviewLaporan.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.frmGl_bukubesar.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.frmGl_lapjurnal.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.frmGl_neracaSaldo.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.frmGl_neraca.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.frmGl_labarugi.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.frmLogin.resources
+F:\Projek diKerjakan\Kasuari\vsPro\vsPro\obj\Debug\vsPro.frmPegawai.resources
+F:\Projek diKerjakan\Kasuari\vsPro_temp\vsPro\bin\Debug\vsPro.exe.config
+F:\Projek diKerjakan\Kasuari\vsPro_temp\vsPro\obj\Debug\vsPro.exe
+F:\Projek diKerjakan\Kasuari\vsPro_temp\vsPro\obj\Debug\vsPro.xml
+F:\Projek diKerjakan\Kasuari\vsPro_temp\vsPro\obj\Debug\vsPro.pdb
